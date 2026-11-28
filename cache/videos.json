@@ -23555,6 +23555,26 @@
       "model": null
     },
     "first_seen": "2026-11-28T12:32:27.639257+00:00",
+    "is_new": false
+  },
+  "i69jEhIt_YM": {
+    "video_id": "i69jEhIt_YM",
+    "title": "Is your job safe from AI? (New Anthropic report)",
+    "published": "2026-11-28T15:03:49+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/i69jEhIt_YM/hqdefault.jpg",
+    "description": "Is your job safe from AI? (New Anthropic report)",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Is your job safe from AI? (New Anthropic report)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-11-28T20:41:25.691901+00:00",
     "is_new": true
   }
 }
