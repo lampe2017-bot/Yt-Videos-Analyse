@@ -23676,5 +23676,45 @@
     },
     "first_seen": "2026-11-30T00:35:14.577758+00:00",
     "is_new": false
+  },
+  "eskEBAbOalY": {
+    "video_id": "eskEBAbOalY",
+    "title": "I don't care if you work 40 hours a week",
+    "published": "2026-11-30T21:00:35+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/eskEBAbOalY/hqdefault.jpg",
+    "description": "I don't care if you work 40 hours a week",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "I don't care if you work 40 hours a week",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-11-30T22:48:17.175148+00:00",
+    "is_new": true
+  },
+  "ZRSH2NGfyu4": {
+    "video_id": "ZRSH2NGfyu4",
+    "title": "How long can you keep up with me on AI?",
+    "published": "2026-11-30T15:05:58+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/ZRSH2NGfyu4/hqdefault.jpg",
+    "description": "How long can you keep up with me on AI?",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "How long can you keep up with me on AI?",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-11-30T22:48:31.118030+00:00",
+    "is_new": true
   }
 }
