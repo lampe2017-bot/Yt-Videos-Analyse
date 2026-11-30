@@ -23635,7 +23635,7 @@
       "model": null
     },
     "first_seen": "2026-11-29T18:24:58.481681+00:00",
-    "is_new": true
+    "is_new": false
   },
   "0Dp4reCwZIc": {
     "video_id": "0Dp4reCwZIc",
@@ -23655,6 +23655,26 @@
       "model": null
     },
     "first_seen": "2026-11-29T18:28:28.109790+00:00",
+    "is_new": false
+  },
+  "Op10szcRk6Y": {
+    "video_id": "Op10szcRk6Y",
+    "title": "People with ADHD are destined to be successful",
+    "published": "2026-11-29T21:02:51+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/Op10szcRk6Y/hqdefault.jpg",
+    "description": "People with ADHD are destined to be successful",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "People with ADHD are destined to be successful",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-11-30T00:35:14.577758+00:00",
     "is_new": true
   }
 }
