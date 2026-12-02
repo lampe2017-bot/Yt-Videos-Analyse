@@ -22819,7 +22819,7 @@
   },
   "dvcxM2aHKGY": {
     "video_id": "dvcxM2aHKGY",
-    "title": "Der Vater der KI: Was KI bald kann, wird keiner glauben! DAS passiert nach AGI (Jürgen Schmidhuber)",
+    "title": "Der Vater der KI: Was 2027 kommt, wird keiner glauben! DAS passiert nach AGI (Jürgen Schmidhuber)",
     "published": "2026-11-19T16:15:30+00:00",
     "thumbnail": "https://i1.ytimg.com/vi/dvcxM2aHKGY/hqdefault.jpg",
     "description": "Prof. Dr. Jürgen Schmidhuber, von der New York Times als Vater der KI bezeichnet, erklärt im Interview, wie nah wir an AGI sind, wieso er einen KI-Crash erwartet und warum KI das Universum erobern wird. Dazu: Agentenschwärme, die sich füreinander opfern, Quantencomputer, die Simulationshypothese und sein ungeschöntes Urteil über Deutschland und China.\n\nDu hast ein Unternehmen, willst den Anschluss nicht verpassen und dir durch KI-Integration einen Wettbewerbsvorteil sichern? Wir implementieren KI-Lösungen in deinem Unternehmen, die WIRKLICH Umsatz bringen und ganze Stellen einsparen. Sichere d",
@@ -23716,5 +23716,65 @@
     },
     "first_seen": "2026-11-30T22:48:31.118030+00:00",
     "is_new": false
+  },
+  "j6EFdcJpcSU": {
+    "video_id": "j6EFdcJpcSU",
+    "title": "„Die Welt merkt NICHT, was gerade passiert!“ KI löst Millenium-Problem, NVIDIA-Skandal & Starmind",
+    "published": "2026-12-01T16:15:12+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/j6EFdcJpcSU/hqdefault.jpg",
+    "description": "Claude beweist die Riemannsche Vermutung, die Labs halten ihre stärksten Modelle zurück und Jensen Huang ist zurück bei Nvidia: Im VORSPRUNG-Podcast besprechen wir alle Entwicklungen, die du jetzt kennen musst.\n\nHol dir den kostenlosen KI-Sicherheitsreport mit den typischen Einfallstoren in deinem Unternehmen: https://kisicherheitsreport.de\n\nDie wichtigsten KI-News jeden Tag kostenlos und anonym im Everlast AI WhatsApp-Kanal: https://everlastwhatsapp.de\n\nProf. Dr. Pero Micic - International führender Experte für Zukunftsstrategien & Managementberater\nhttps://www.linkedin.com/in/peromicic/ \nRob",
+    "channel_handle": "everlastai",
+    "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Claude beweist die Riemannsche Vermutung, die Labs halten ihre stärksten Modelle zurück und Jensen Huang ist zurück bei Nvidia: Im VORSPRUNG-Podcast besprechen wir alle Entwicklungen, die du jetzt kennen musst.\n\nHol dir den kostenlosen KI-S…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-02T09:11:52.511111+00:00",
+    "is_new": true
+  },
+  "Ev7_yDn0uzI": {
+    "video_id": "Ev7_yDn0uzI",
+    "title": "Would you train or fire these employees?",
+    "published": "2026-12-01T21:01:04+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/Ev7_yDn0uzI/hqdefault.jpg",
+    "description": "Would you train or fire these employees?",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Would you train or fire these employees?",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-02T09:14:49.487140+00:00",
+    "is_new": true
+  },
+  "-rqe3kT6w-Y": {
+    "video_id": "-rqe3kT6w-Y",
+    "title": "Stop using AI to do dumb things faster",
+    "published": "2026-12-01T15:05:00+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/-rqe3kT6w-Y/hqdefault.jpg",
+    "description": "Stop using AI to do dumb things faster",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Stop using AI to do dumb things faster",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-02T09:15:03.495398+00:00",
+    "is_new": true
   }
 }
