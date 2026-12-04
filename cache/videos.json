@@ -23735,7 +23735,7 @@
       "model": null
     },
     "first_seen": "2026-12-02T09:11:52.511111+00:00",
-    "is_new": true
+    "is_new": false
   },
   "Ev7_yDn0uzI": {
     "video_id": "Ev7_yDn0uzI",
@@ -23755,7 +23755,7 @@
       "model": null
     },
     "first_seen": "2026-12-02T09:14:49.487140+00:00",
-    "is_new": true
+    "is_new": false
   },
   "-rqe3kT6w-Y": {
     "video_id": "-rqe3kT6w-Y",
@@ -23775,6 +23775,146 @@
       "model": null
     },
     "first_seen": "2026-12-02T09:15:03.495398+00:00",
+    "is_new": false
+  },
+  "Hbi1jcRsUXg": {
+    "video_id": "Hbi1jcRsUXg",
+    "title": "Was bis 2036 kommt, wird mir niemand glauben! Roboter-Städte, KI-Staaten & Weltraumkolonien",
+    "published": "2026-12-03T16:15:14+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/Hbi1jcRsUXg/hqdefault.jpg",
+    "description": "In diesem Interview mit Dr. Titus Gebel, Volljurist, Rohstoff-Unternehmer und Erfinder der freien Privatstädte, sprechen wir darüber, wie KI eine Stadt für eine Million Menschen mit nur 20 Mitarbeitern verwalten kann und warum Roboter solche Städte bald in wenigen Jahren bauen. Dazu: KI-Schiedsgerichte, Firmen ohne Menschen, Städte auf dem Meer und dem Mond und sein Nuklear-Startup NX Atomics.\n\nSichere dir den kostenfreien Voice-Agent-Megakurs (ca. 2 Stunden) inklusive ausführlichem PDF-Report: https://voiceagentreport.de\n\nHol dir jeden Tag die wichtigsten Updates aus KI, Robotik und Zukunft m",
+    "channel_handle": "everlastai",
+    "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "In diesem Interview mit Dr. Titus Gebel, Volljurist, Rohstoff-Unternehmer und Erfinder der freien Privatstädte, sprechen wir darüber, wie KI eine Stadt für eine Million Menschen mit nur 20 Mitarbeitern verwalten kann und warum Roboter solch…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-04T07:26:58.064961+00:00",
+    "is_new": true
+  },
+  "UOJOvFRXkeE": {
+    "video_id": "UOJOvFRXkeE",
+    "title": "Should you keep these tasks or delegate them?",
+    "published": "2026-12-03T21:01:52+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/UOJOvFRXkeE/hqdefault.jpg",
+    "description": "Should you keep these tasks or delegate them?",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Should you keep these tasks or delegate them?",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-04T07:30:02.241374+00:00",
+    "is_new": true
+  },
+  "I2ZZGSctU7U": {
+    "video_id": "I2ZZGSctU7U",
+    "title": "End of the year AI Tools ranked",
+    "published": "2026-12-03T15:04:55+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/I2ZZGSctU7U/hqdefault.jpg",
+    "description": "End of the year AI Tools ranked",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "End of the year AI Tools ranked",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-04T07:30:15.883476+00:00",
+    "is_new": true
+  },
+  "5h52RqgQsHM": {
+    "video_id": "5h52RqgQsHM",
+    "title": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
+    "published": "2026-12-02T21:02:36+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/5h52RqgQsHM/hqdefault.jpg",
+    "description": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-04T07:30:29.323593+00:00",
+    "is_new": true
+  },
+  "zBjv4LE_XwI": {
+    "video_id": "zBjv4LE_XwI",
+    "title": "You NEED to set these Grok Bots up",
+    "published": "2026-12-02T15:03:19+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/zBjv4LE_XwI/hqdefault.jpg",
+    "description": "You NEED to set these Grok Bots up",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "You NEED to set these Grok Bots up",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-04T07:30:44.056803+00:00",
+    "is_new": true
+  },
+  "71sy24VxYDA": {
+    "video_id": "71sy24VxYDA",
+    "title": "If you only watch one business video, make it this one",
+    "published": "2026-12-02T13:00:16+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/71sy24VxYDA/hqdefault.jpg",
+    "description": "✅ Get your FREE CEO Scorecard: https://go.danmartell.com/ceo-scorecard-lf-739\n\nI spent about 30 years learning business the slow way, mostly by getting things wrong.\n\nIn this video, I answer the questions business owners ask me most, from landing your first customers to building a team that runs without you.\n\nEach answer is the short version of what took me years to figure out.\n\nPick the question that hits hardest and work on it this week.\n\n▸▸ Subscribe to The Martell Method Newsletter: https://bit.ly/3XEBXez\n\n▸▸ Get My New Book (Buy Back Your Time): https://bit.ly/3pCTG78\n\nIG: @danmartell",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "✅ Get your FREE CEO Scorecard: https://go.danmartell.com/ceo-scorecard-lf-739\n\nI spent about 30 years learning business the slow way, mostly by getting things wrong.\n\nIn this video, I answer the questions business owners ask me most, from l…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-04T07:30:57.131620+00:00",
+    "is_new": true
+  },
+  "f0mCl2gl6nY": {
+    "video_id": "f0mCl2gl6nY",
+    "title": "KI ist außer Kontrolle geraten",
+    "published": "2026-12-02T18:55:16+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/f0mCl2gl6nY/hqdefault.jpg",
+    "description": "Zero Knowledge Cloud: https://internxt.sjv.io/jR9kP6\n(Letzte Chance für 90% Cyber Week Rabatt!!)\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🐦 Socials: https://go.niklassteenfatt.com/links\n\n💡AUS DEM VIDEO:\nhttps://darioamodei.com/post/we-must-pace-the-frontier\nhttps://darioamodei.com/post/we-must-pace-the-frontier-part-2\n\n⌚️Timestamps:\n0:00 Ankündigung von Anthropic\n1:34 Tempolimit für KI\n3:01 Zeitenwende\n6",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Zero Knowledge Cloud: https://internxt.sjv.io/jR9kP6\n(Letzte Chance für 90% Cyber Week Rabatt!!)\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssys…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-04T07:34:46.063331+00:00",
     "is_new": true
   }
 }
