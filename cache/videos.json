@@ -23705,7 +23705,7 @@
     "description": "How long can you keep up with me on AI?",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:38",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "How long can you keep up with me on AI?",
@@ -23795,7 +23795,7 @@
       "model": null
     },
     "first_seen": "2026-12-04T07:26:58.064961+00:00",
-    "is_new": true
+    "is_new": false
   },
   "UOJOvFRXkeE": {
     "video_id": "UOJOvFRXkeE",
@@ -23815,7 +23815,7 @@
       "model": null
     },
     "first_seen": "2026-12-04T07:30:02.241374+00:00",
-    "is_new": true
+    "is_new": false
   },
   "I2ZZGSctU7U": {
     "video_id": "I2ZZGSctU7U",
@@ -23835,7 +23835,7 @@
       "model": null
     },
     "first_seen": "2026-12-04T07:30:15.883476+00:00",
-    "is_new": true
+    "is_new": false
   },
   "5h52RqgQsHM": {
     "video_id": "5h52RqgQsHM",
@@ -23855,7 +23855,7 @@
       "model": null
     },
     "first_seen": "2026-12-04T07:30:29.323593+00:00",
-    "is_new": true
+    "is_new": false
   },
   "zBjv4LE_XwI": {
     "video_id": "zBjv4LE_XwI",
@@ -23875,7 +23875,7 @@
       "model": null
     },
     "first_seen": "2026-12-04T07:30:44.056803+00:00",
-    "is_new": true
+    "is_new": false
   },
   "71sy24VxYDA": {
     "video_id": "71sy24VxYDA",
@@ -23895,7 +23895,7 @@
       "model": null
     },
     "first_seen": "2026-12-04T07:30:57.131620+00:00",
-    "is_new": true
+    "is_new": false
   },
   "f0mCl2gl6nY": {
     "video_id": "f0mCl2gl6nY",
@@ -23915,6 +23915,26 @@
       "model": null
     },
     "first_seen": "2026-12-04T07:34:46.063331+00:00",
+    "is_new": false
+  },
+  "W8yQlc83Eh8": {
+    "video_id": "W8yQlc83Eh8",
+    "title": "3 AI Tools to make $1M",
+    "published": "2026-12-04T15:03:26+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/W8yQlc83Eh8/hqdefault.jpg",
+    "description": "3 AI Tools to make $1M",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "3 AI Tools to make $1M",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-04T16:15:27.042224+00:00",
     "is_new": true
   }
 }
