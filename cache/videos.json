@@ -23975,7 +23975,7 @@
       "model": null
     },
     "first_seen": "2026-12-05T13:56:26.237958+00:00",
-    "is_new": true
+    "is_new": false
   },
   "lTg75gZOnhc": {
     "video_id": "lTg75gZOnhc",
@@ -23985,7 +23985,7 @@
     "description": "Der größte Durchbruch oder der Anfang vom Ende? 😨",
     "channel_handle": "niklassteenfatt",
     "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
-    "duration": "",
+    "duration": "2:58",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Der größte Durchbruch oder der Anfang vom Ende? 😨",
@@ -23995,6 +23995,46 @@
       "model": null
     },
     "first_seen": "2026-12-05T14:01:25.938437+00:00",
+    "is_new": false
+  },
+  "4nX-iRBfRf4": {
+    "video_id": "4nX-iRBfRf4",
+    "title": "ADHD actually makes you more money (if you do this)",
+    "published": "2026-12-05T21:01:02+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/4nX-iRBfRf4/hqdefault.jpg",
+    "description": "ADHD actually makes you more money (if you do this)",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "ADHD actually makes you more money (if you do this)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-05T21:40:47.144725+00:00",
+    "is_new": true
+  },
+  "og7Pdm7k0YM": {
+    "video_id": "og7Pdm7k0YM",
+    "title": "3 Prompts that find you money",
+    "published": "2026-12-05T15:04:23+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/og7Pdm7k0YM/hqdefault.jpg",
+    "description": "3 Prompts that find you money",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "3 Prompts that find you money",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-05T21:41:00.493617+00:00",
     "is_new": true
   }
 }
