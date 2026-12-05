@@ -23565,7 +23565,7 @@
     "description": "Is your job safe from AI? (New Anthropic report)",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:33",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Is your job safe from AI? (New Anthropic report)",
@@ -23925,7 +23925,7 @@
     "description": "3 AI Tools to make $1M",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:42",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "3 AI Tools to make $1M",
@@ -23956,5 +23956,45 @@
     },
     "first_seen": "2026-12-04T23:26:12.409233+00:00",
     "is_new": false
+  },
+  "Hlh0rfi6yQk": {
+    "video_id": "Hlh0rfi6yQk",
+    "title": "Bitte unterschätze lokale KI nicht! 5 Geschäftsmodelle, die Unternehmen jetzt suchen",
+    "published": "2026-12-05T09:15:19+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/Hlh0rfi6yQk/hqdefault.jpg",
+    "description": "In diesem Video zeige ich dir fünf konkrete Geschäftsmodelle, mit denen du als KI-Agentur mit lokaler KI Geld verdienst: vom lokalen KI-Wissensmanagement über DSGVO-sichere Chatbots bis zur KI-Backup-Versicherung für Unternehmen. Dazu: echte Kundenbeispiele von Everlast AI, vom Sicherheitsglas-Hersteller bis zur Zahnärztin.\n\nBewirb dich jetzt als RelationFlow Partner: https://relationflow.io/partner\n\nKostenfreies Erstgespräch: https://www.kiberatung.de/?utm_source=kiberatung.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=LeonardSchmedding\n\nBaue deine KI-Agentur auf: https://aiagen",
+    "channel_handle": "LeonardSchmedding",
+    "channel_id": "UCiKCgeGNFCoLF086q-Bl-HA",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "In diesem Video zeige ich dir fünf konkrete Geschäftsmodelle, mit denen du als KI-Agentur mit lokaler KI Geld verdienst: vom lokalen KI-Wissensmanagement über DSGVO-sichere Chatbots bis zur KI-Backup-Versicherung für Unternehmen. Dazu: echt…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-05T13:56:26.237958+00:00",
+    "is_new": true
+  },
+  "lTg75gZOnhc": {
+    "video_id": "lTg75gZOnhc",
+    "title": "Der größte Durchbruch oder der Anfang vom Ende? 😨",
+    "published": "2026-12-05T13:17:46+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/lTg75gZOnhc/hqdefault.jpg",
+    "description": "Der größte Durchbruch oder der Anfang vom Ende? 😨",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Der größte Durchbruch oder der Anfang vom Ende? 😨",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-05T14:01:25.938437+00:00",
+    "is_new": true
   }
 }
