@@ -24036,5 +24036,25 @@
     },
     "first_seen": "2026-12-05T21:41:00.493617+00:00",
     "is_new": false
+  },
+  "adANx5zfVtI": {
+    "video_id": "adANx5zfVtI",
+    "title": "KI knackt die Verschlüsselung des Internets: Das steckt wirklich dahinter | KI-NEWS",
+    "published": "2026-12-06T09:22:55+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/adANx5zfVtI/hqdefault.jpg",
+    "description": "KI-News der Woche: KI soll die Verschlüsselung des Internets geknackt haben, die NSA und neun Tech-Konzerne fordern den sofortigen Umstieg. Ich zeige, was Anthropic wirklich gefunden hat und was das für dein Bankkonto, deine Mails und dein Unternehmen bedeutet.\n\nHol dir den kostenlosen KI-Sicherheitsreport mit den typischen Einfallstoren in deinem Unternehmen: https://kisicherheitsreport.de\n\nLass deine App und Software von KI-Agenten auf Sicherheitslücken testen, mit dem Everlast Security Snapshot: https://www.kiberatung.de/security-snapshot\n\nGewinne bis zu 10.000 € mit deiner App in der Agent",
+    "channel_handle": "everlastai",
+    "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "KI-News der Woche: KI soll die Verschlüsselung des Internets geknackt haben, die NSA und neun Tech-Konzerne fordern den sofortigen Umstieg. Ich zeige, was Anthropic wirklich gefunden hat und was das für dein Bankkonto, deine Mails und dein …"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-06T11:03:19.504257+00:00",
+    "is_new": true
   }
 }
