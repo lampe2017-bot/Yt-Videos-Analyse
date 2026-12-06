@@ -23865,7 +23865,7 @@
     "description": "You NEED to set these Grok Bots up",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:53",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "You NEED to set these Grok Bots up",
@@ -24015,7 +24015,7 @@
       "model": null
     },
     "first_seen": "2026-12-05T21:40:47.144725+00:00",
-    "is_new": true
+    "is_new": false
   },
   "og7Pdm7k0YM": {
     "video_id": "og7Pdm7k0YM",
@@ -24025,7 +24025,7 @@
     "description": "3 Prompts that find you money",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:57",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "3 Prompts that find you money",
@@ -24035,6 +24035,6 @@
       "model": null
     },
     "first_seen": "2026-12-05T21:41:00.493617+00:00",
-    "is_new": true
+    "is_new": false
   }
 }
