@@ -23945,7 +23945,7 @@
     "description": "The people in my life will forever be my biggest flex",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:41",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "What Is A Man's Greatest Flex",
@@ -24115,6 +24115,6 @@
       "model": null
     },
     "first_seen": "2026-12-07T01:23:52.411130+00:00",
-    "is_new": true
+    "is_new": false
   }
 }
