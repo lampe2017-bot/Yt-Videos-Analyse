@@ -23345,7 +23345,7 @@
     "description": "",
     "channel_handle": "niklassteenfatt",
     "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
-    "duration": "",
+    "duration": "1:37",
     "transcript_lang": null,
     "summary": {
       "hook": "Kein Auto-Transkript verfügbar.",
@@ -23765,7 +23765,7 @@
     "description": "Stop using AI to do dumb things faster",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:27",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Stop using AI to do dumb things faster",
@@ -23805,7 +23805,7 @@
     "description": "Should you keep these tasks or delegate them?",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:38",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Should you keep these tasks or delegate them?",
@@ -24075,7 +24075,7 @@
       "model": null
     },
     "first_seen": "2026-12-06T19:28:41.107106+00:00",
-    "is_new": true
+    "is_new": false
   },
   "OMtsA6JOVr4": {
     "video_id": "OMtsA6JOVr4",
@@ -24095,6 +24095,26 @@
       "model": null
     },
     "first_seen": "2026-12-06T19:30:56.292389+00:00",
+    "is_new": false
+  },
+  "4xdU8spRc_A": {
+    "video_id": "4xdU8spRc_A",
+    "title": "You won't get replaced by AI (if you build these skills)",
+    "published": "2026-12-06T21:02:03+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/4xdU8spRc_A/hqdefault.jpg",
+    "description": "You won't get replaced by AI (if you build these skills)",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "You won't get replaced by AI (if you build these skills)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-07T01:23:52.411130+00:00",
     "is_new": true
   }
 }
