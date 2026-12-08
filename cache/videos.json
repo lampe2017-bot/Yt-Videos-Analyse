@@ -23845,7 +23845,7 @@
     "description": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:50",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
@@ -24116,5 +24116,65 @@
     },
     "first_seen": "2026-12-07T01:23:52.411130+00:00",
     "is_new": false
+  },
+  "ngRlq-VJ_zY": {
+    "video_id": "ngRlq-VJ_zY",
+    "title": "Ranking the best use cases for AI in business",
+    "published": "2026-12-07T21:01:52+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/ngRlq-VJ_zY/hqdefault.jpg",
+    "description": "Ranking the best use cases for AI in business",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Ranking the best use cases for AI in business",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-07T23:57:55.239024+00:00",
+    "is_new": true
+  },
+  "H8ezCVwm-C4": {
+    "video_id": "H8ezCVwm-C4",
+    "title": "GrokBot can run your whole business",
+    "published": "2026-12-07T15:06:47+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/H8ezCVwm-C4/hqdefault.jpg",
+    "description": "",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "1:06",
+    "transcript_lang": null,
+    "summary": {
+      "hook": "Kein Auto-Transkript verfügbar.",
+      "bullets": [
+        "—"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-07T23:58:00.477181+00:00",
+    "is_new": true
+  },
+  "69rjjrD5Ncg": {
+    "video_id": "69rjjrD5Ncg",
+    "title": "Anzeige | Mein KI-Workflow mit der Logitech MX Master 4 @logitech",
+    "published": "2026-12-07T17:14:18+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/69rjjrD5Ncg/hqdefault.jpg",
+    "description": "",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": null,
+    "summary": {
+      "hook": "Kein Auto-Transkript verfügbar.",
+      "bullets": [
+        "—"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-08T00:01:04.827117+00:00",
+    "is_new": true
   }
 }
