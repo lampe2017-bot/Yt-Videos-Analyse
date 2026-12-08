@@ -24135,7 +24135,7 @@
       "model": null
     },
     "first_seen": "2026-12-07T23:57:55.239024+00:00",
-    "is_new": true
+    "is_new": false
   },
   "H8ezCVwm-C4": {
     "video_id": "H8ezCVwm-C4",
@@ -24155,7 +24155,7 @@
       "model": null
     },
     "first_seen": "2026-12-07T23:58:00.477181+00:00",
-    "is_new": true
+    "is_new": false
   },
   "69rjjrD5Ncg": {
     "video_id": "69rjjrD5Ncg",
@@ -24165,7 +24165,7 @@
     "description": "",
     "channel_handle": "niklassteenfatt",
     "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
-    "duration": "",
+    "duration": "2:07",
     "transcript_lang": null,
     "summary": {
       "hook": "Kein Auto-Transkript verfügbar.",
@@ -24175,6 +24175,26 @@
       "model": null
     },
     "first_seen": "2026-12-08T00:01:04.827117+00:00",
+    "is_new": false
+  },
+  "7ZMzxwzE0-A": {
+    "video_id": "7ZMzxwzE0-A",
+    "title": "Damit hat niemand gerechnet!",
+    "published": "2026-12-08T03:11:06+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/7ZMzxwzE0-A/hqdefault.jpg",
+    "description": "Kostenlose CRM-Software: https://www.bitrix24.de/~oKPZ3\n(Empfehlung für alle, die Apps mit echten Kunden bauen!)\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🐦 Socials: https://go.niklassteenfatt.com/links\n\n⌚️Timestamps:\n0:00 Intro\n2:08 Das Experiment\n2:55 Website\n7:04 Plot-Twist\n9:36 Pomodoro-Timer\n17:14 Strategiespiel\n24:05 Feedback-Runde\n25:50 Zwischenstand\n29:00 Website, Runde 2\n34:09 Pomodoro, Runde 2\n3",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Kostenlose CRM-Software: https://www.bitrix24.de/~oKPZ3\n(Empfehlung für alle, die Apps mit echten Kunden bauen!)\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes P…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-08T08:58:53.071330+00:00",
     "is_new": true
   }
 }
