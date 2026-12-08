@@ -24195,6 +24195,46 @@
       "model": null
     },
     "first_seen": "2026-12-08T08:58:53.071330+00:00",
+    "is_new": false
+  },
+  "-TrGDIxh1_U": {
+    "video_id": "-TrGDIxh1_U",
+    "title": "Die Intelligenzexplosion hat begonnen",
+    "published": "2026-12-08T16:15:09+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/-TrGDIxh1_U/hqdefault.jpg",
+    "description": "Leopold Aschenbrenner, Ex-OpenAI-Forscher und Gründer des Fonds Situational Awareness, sagt in einem geleakten 167-seitigen Brief: Die Intelligenzexplosion hat begonnen, und bereits 2027 ist die Welt, in der wir aufgewachsen sind, nicht mehr wiederzuerkennen.\n\nSichere dir unsere kostenfreien KI-Reports: https://www.kiberatung.de/kostenlose-reports\n\nDu hast ein Unternehmen, willst den Anschluss nicht verpassen und dir durch KI-Integration einen Wettbewerbsvorteil sichern? Wir implementieren KI-Lösungen in deinem Unternehmen, die WIRKLICH Umsatz bringen und ganze Stellen einsparen. Sichere dir h",
+    "channel_handle": "everlastai",
+    "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Leopold Aschenbrenner, Ex-OpenAI-Forscher und Gründer des Fonds Situational Awareness, sagt in einem geleakten 167-seitigen Brief: Die Intelligenzexplosion hat begonnen, und bereits 2027 ist die Welt, in der wir aufgewachsen sind, nicht meh…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-08T20:59:09.101936+00:00",
+    "is_new": true
+  },
+  "8yDaXY0nMo8": {
+    "video_id": "8yDaXY0nMo8",
+    "title": "Who are you giving back to this Christmas?",
+    "published": "2026-12-08T15:05:30+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/8yDaXY0nMo8/hqdefault.jpg",
+    "description": "Who are you giving back to this Christmas?",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Who are you giving back to this Christmas?",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-08T21:02:53.266690+00:00",
     "is_new": true
   }
 }
