@@ -24225,7 +24225,7 @@
     "description": "Who are you giving back to this Christmas?",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "1:03",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Who are you giving back to this Christmas?",
@@ -24255,6 +24255,46 @@
       "model": null
     },
     "first_seen": "2026-12-09T05:22:33.125916+00:00",
+    "is_new": false
+  },
+  "goojKkAct_U": {
+    "video_id": "goojKkAct_U",
+    "title": "I’ve been keeping a secret…",
+    "published": "2026-12-09T16:00:09+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/goojKkAct_U/hqdefault.jpg",
+    "description": "✅ Register for my FREE live AI Freedom Workshop on Jan 16: https://go.danmartell.com/aifw-yt-video-lf763\n\nI'm going to teach you everything I know, LIVE on January 16th.\n\nA totally free AI workshop based on my new book, Let Go to Grow, that breaks down everything I've learned over the last 30 years of building and selling companies.\n\nNo more gatekeeping. This is the stuff every billionaire business owner I've coached uses to build their empire. And it's how I run a $100M company from my house in Cabo.\n\nIt's for business owners who are still the bottleneck. If the business still runs through yo",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "✅ Register for my FREE live AI Freedom Workshop on Jan 16: https://go.danmartell.com/aifw-yt-video-lf763\n\nI'm going to teach you everything I know, LIVE on January 16th.\n\nA totally free AI workshop based on my new book, Let Go to Grow, that…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-09T19:15:10.473497+00:00",
+    "is_new": true
+  },
+  "gTnZZzbOWjU": {
+    "video_id": "gTnZZzbOWjU",
+    "title": "Werden wir alle arbeitslos?",
+    "published": "2026-12-09T15:56:34+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/gTnZZzbOWjU/hqdefault.jpg",
+    "description": "Empfehlung für E-Mail Marketing: https://www.brevo.com/de/partners/niklas-steenfatt/?utm_source=niklas&utm_medium=partnership&utm_campaign=influencer\n(Code: NIKLAS50 für 50% auf Starter und Standard Pläne!)\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🐦 Socials: https://go.niklassteenfatt.com/links\n\n⌚️Timestamps:\n0:00 Intro\n0:52 Flugbegleiter\n1:31 Pilot\n2:29 Marketingmanager\n4:12 Vertriebler\n5:16 Journalist\n",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Empfehlung für E-Mail Marketing: https://www.brevo.com/de/partners/niklas-steenfatt/?utm_source=niklas&utm_medium=partnership&utm_campaign=influencer\n(Code: NIKLAS50 für 50% auf Starter und Standard Pläne!)\n\n🌟 Teste deine Lebensbalance: htt…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-09T19:17:52.740073+00:00",
     "is_new": true
   }
 }
