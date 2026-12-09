@@ -23425,7 +23425,7 @@
     "description": "",
     "channel_handle": "niklassteenfatt",
     "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
-    "duration": "",
+    "duration": "2:32",
     "transcript_lang": null,
     "summary": {
       "hook": "Kein Auto-Transkript verfügbar.",
@@ -24005,7 +24005,7 @@
     "description": "ADHD actually makes you more money (if you do this)",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:46",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "ADHD actually makes you more money (if you do this)",
@@ -24065,7 +24065,7 @@
     "description": "AI just killed Virtual Assistants",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:32",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "AI just killed Virtual Assistants",
@@ -24105,7 +24105,7 @@
     "description": "You won't get replaced by AI (if you build these skills)",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "1:03",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "You won't get replaced by AI (if you build these skills)",
@@ -24125,7 +24125,7 @@
     "description": "Ranking the best use cases for AI in business",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:47",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Ranking the best use cases for AI in business",
@@ -24215,7 +24215,7 @@
       "model": null
     },
     "first_seen": "2026-12-08T20:59:09.101936+00:00",
-    "is_new": true
+    "is_new": false
   },
   "8yDaXY0nMo8": {
     "video_id": "8yDaXY0nMo8",
@@ -24235,6 +24235,26 @@
       "model": null
     },
     "first_seen": "2026-12-08T21:02:53.266690+00:00",
+    "is_new": false
+  },
+  "yb_3paHZ00A": {
+    "video_id": "yb_3paHZ00A",
+    "title": "You should hire young go getters for your business, no experience needed",
+    "published": "2026-12-08T21:03:17+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/yb_3paHZ00A/hqdefault.jpg",
+    "description": "You should hire young go getters for your business, no experience needed",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "0:34",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "You should hire young go getters for your business, no experience needed",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-09T05:22:33.125916+00:00",
     "is_new": true
   }
 }
