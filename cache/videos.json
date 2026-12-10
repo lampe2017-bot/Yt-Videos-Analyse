@@ -24275,7 +24275,7 @@
       "model": null
     },
     "first_seen": "2026-12-09T19:15:10.473497+00:00",
-    "is_new": true
+    "is_new": false
   },
   "gTnZZzbOWjU": {
     "video_id": "gTnZZzbOWjU",
@@ -24295,6 +24295,46 @@
       "model": null
     },
     "first_seen": "2026-12-09T19:17:52.740073+00:00",
+    "is_new": false
+  },
+  "dT2Y-_yTGLI": {
+    "video_id": "dT2Y-_yTGLI",
+    "title": "POV: you're at a luxury Christmas Parade",
+    "published": "2026-12-10T01:01:32+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/dT2Y-_yTGLI/hqdefault.jpg",
+    "description": "Thank you @augustmotorcars for hosting an incredible event for a great cause 💪",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "0:15",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "POV: you're at a luxury Christmas Parade",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-10T08:28:44.592938+00:00",
+    "is_new": true
+  },
+  "vTxuc9n5zgo": {
+    "video_id": "vTxuc9n5zgo",
+    "title": "$100M CEO ranks AI tasks from easy to hard",
+    "published": "2026-12-09T21:02:44+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/vTxuc9n5zgo/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/5xnnp",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "$100M CEO ranks AI tasks from easy to hard",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-10T08:28:58.157851+00:00",
     "is_new": true
   }
 }
