@@ -24495,7 +24495,7 @@
       "model": null
     },
     "first_seen": "2026-12-13T00:44:18.982441+00:00",
-    "is_new": true
+    "is_new": false
   },
   "GRhVynaU86I": {
     "video_id": "GRhVynaU86I",
@@ -24515,7 +24515,7 @@
       "model": null
     },
     "first_seen": "2026-12-13T00:45:49.150858+00:00",
-    "is_new": true
+    "is_new": false
   },
   "Myo0ThAlNFA": {
     "video_id": "Myo0ThAlNFA",
@@ -24535,7 +24535,7 @@
       "model": null
     },
     "first_seen": "2026-12-13T00:46:02.488635+00:00",
-    "is_new": true
+    "is_new": false
   },
   "FCZfICAT1d0": {
     "video_id": "FCZfICAT1d0",
@@ -24555,7 +24555,7 @@
       "model": null
     },
     "first_seen": "2026-12-13T00:49:16.763228+00:00",
-    "is_new": true
+    "is_new": false
   },
   "sGsXhTBvfX0": {
     "video_id": "sGsXhTBvfX0",
@@ -24575,6 +24575,26 @@
       "model": null
     },
     "first_seen": "2026-12-13T00:49:30.419071+00:00",
+    "is_new": false
+  },
+  "Lfg51vZ-Wjg": {
+    "video_id": "Lfg51vZ-Wjg",
+    "title": "Riesiges Update: Claude Duet, GPT-6.3 Astra, Claude AppStore & Nano Banana 3 | KI-NEWS",
+    "published": "2026-12-13T09:15:03+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/Lfg51vZ-Wjg/hqdefault.jpg",
+    "description": "KI-News: Das kann Claude Duet wirklich. Dazu Claudes neuer App Store Explore, Nano Banana 3, HappyWan, GPT-6.3 Astra im Praxistest gegen Claude Fable 5.2.\n\nSichere dir kostenfrei deinen Platz im Agentic Marketing Workshop: In rund 2 Stunden besprechen wir live inklusive persönlichem Q&A, was du jetzt wissen musst, um dich und dein Unternehmen zukunftssicher aufzustellen: https://kilernen.de/agentic-marketing-workshop\n\nGewinne bis zu 10.000 € mit deiner App in der Agentic Coding Challenge. Die Teilnahme ist kostenfrei für alle aus der Claude Code und der Agentic Coding Masterclass, Einreichung ",
+    "channel_handle": "everlastai",
+    "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "KI-News: Das kann Claude Duet wirklich. Dazu Claudes neuer App Store Explore, Nano Banana 3, HappyWan, GPT-6.3 Astra im Praxistest gegen Claude Fable 5.2.\n\nSichere dir kostenfrei deinen Platz im Agentic Marketing Workshop: In rund 2 Stunden…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-13T13:58:03.274924+00:00",
     "is_new": true
   }
 }
