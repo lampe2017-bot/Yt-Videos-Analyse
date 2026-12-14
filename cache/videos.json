@@ -24199,7 +24199,7 @@
   },
   "-TrGDIxh1_U": {
     "video_id": "-TrGDIxh1_U",
-    "title": "Die Intelligenzexplosion hat begonnen. Die meisten verstehen nicht, was das bedeutet",
+    "title": "Die Intelligenzexplosion hat begonnen. Die meisten verstehen nicht, was jetzt kommt",
     "published": "2026-12-08T16:15:09+00:00",
     "thumbnail": "https://i2.ytimg.com/vi/-TrGDIxh1_U/hqdefault.jpg",
     "description": "Leopold Aschenbrenner, Ex-OpenAI-Forscher und Gründer des Fonds Situational Awareness, sagt in einem geleakten 167-seitigen Brief: Die Intelligenzexplosion hat begonnen, und bereits 2027 ist die Welt, in der wir aufgewachsen sind, nicht mehr wiederzuerkennen.\n\nSichere dir unsere kostenfreien KI-Reports: https://www.kiberatung.de/kostenlose-reports\n\nDu hast ein Unternehmen, willst den Anschluss nicht verpassen und dir durch KI-Integration einen Wettbewerbsvorteil sichern? Wir implementieren KI-Lösungen in deinem Unternehmen, die WIRKLICH Umsatz bringen und ganze Stellen einsparen. Sichere dir h",
@@ -24615,7 +24615,7 @@
       "model": null
     },
     "first_seen": "2026-12-14T04:50:56.487686+00:00",
-    "is_new": true
+    "is_new": false
   },
   "bw2MTx62aBc": {
     "video_id": "bw2MTx62aBc",
@@ -24635,7 +24635,7 @@
       "model": null
     },
     "first_seen": "2026-12-14T04:51:09.887977+00:00",
-    "is_new": true
+    "is_new": false
   },
   "XhxFLsZmyVg": {
     "video_id": "XhxFLsZmyVg",
@@ -24655,6 +24655,86 @@
       "model": null
     },
     "first_seen": "2026-12-14T04:53:25.450330+00:00",
+    "is_new": false
+  },
+  "AZ26UDqISdE": {
+    "video_id": "AZ26UDqISdE",
+    "title": "10.000 Stunden Claude-Wissen in 20 Minuten (Vom Anfänger zum Profi in 2027)",
+    "published": "2026-12-14T16:15:32+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/AZ26UDqISdE/hqdefault.jpg",
+    "description": "In diesem Video zeige ich dir 17 konkrete Tipps aus über 10.000 Stunden Praxis mit Claude Code, mit denen du ein Vielfaches aus deinem Claude-Abo herausholst und unabhängig von einzelnen Anbietern bleibst. \n\nClaude-Kostenoptimierungs-Report (kostenfreies PDF): https://www.kiberatung.de/report/claude-kosten-report\n\nNimm die Abkürzung und sichere dir die Claude Code Masterclass: https://claudecodekurs.de \n\nWarteliste zur Browser Use Masterclass: https://browseruse.de\n\nDu hast ein Unternehmen, willst den Anschluss nicht verpassen und dir durch KI-Integration einen Wettbewerbsvorteil sichern? Wir ",
+    "channel_handle": "everlastai",
+    "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "In diesem Video zeige ich dir 17 konkrete Tipps aus über 10.000 Stunden Praxis mit Claude Code, mit denen du ein Vielfaches aus deinem Claude-Abo herausholst und unabhängig von einzelnen Anbietern bleibst. \n\nClaude-Kostenoptimierungs-Report…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-14T21:47:52.601126+00:00",
+    "is_new": true
+  },
+  "Ho3rS8VGFoE": {
+    "video_id": "Ho3rS8VGFoE",
+    "title": "Who wants to be a millionaire?",
+    "published": "2026-12-14T21:02:47+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/Ho3rS8VGFoE/hqdefault.jpg",
+    "description": "Who wants to be a millionaire?",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Who wants to be a millionaire?",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-14T21:52:31.486397+00:00",
+    "is_new": true
+  },
+  "XTpK91ve2TA": {
+    "video_id": "XTpK91ve2TA",
+    "title": "Is Prompting AI dead in 2027?",
+    "published": "2026-12-14T15:02:40+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/XTpK91ve2TA/hqdefault.jpg",
+    "description": "Is Prompting AI dead in 2027?",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Is Prompting AI dead in 2027?",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-14T21:52:45.229705+00:00",
+    "is_new": true
+  },
+  "Tw-B8VU9f2M": {
+    "video_id": "Tw-B8VU9f2M",
+    "title": "Nano Banana 3 hat Web Design für immer verändert",
+    "published": "2026-12-14T13:38:23+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/Tw-B8VU9f2M/hqdefault.jpg",
+    "description": "Jetzt Nano Banana 3 testen: https://higgsfield.ai/ab/xsnzhd\n\nMeine Quest App: https://quest.app/\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🐦 Socials: https://go.niklassteenfatt.com/links\n\n⌚️Timestamps:\n0:00 Intro\n0:27 Website-Vergleich\n2:35 Bilder bearbeiten\n4:38 MCP einrichten\n6:04 Schulwebsite\n9:23 Digitales Produkt\n11:09 Produktfotos\n13:36 Tastatur\n15:10 Kosten\n16:00 Feinschliff\n17:32 Fazit\n\nJetzt dein",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Jetzt Nano Banana 3 testen: https://higgsfield.ai/ab/xsnzhd\n\nMeine Quest App: https://quest.app/\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssys…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-14T21:56:55.006130+00:00",
     "is_new": true
   }
 }
