@@ -24675,7 +24675,7 @@
       "model": null
     },
     "first_seen": "2026-12-14T21:47:52.601126+00:00",
-    "is_new": true
+    "is_new": false
   },
   "Ho3rS8VGFoE": {
     "video_id": "Ho3rS8VGFoE",
@@ -24695,7 +24695,7 @@
       "model": null
     },
     "first_seen": "2026-12-14T21:52:31.486397+00:00",
-    "is_new": true
+    "is_new": false
   },
   "XTpK91ve2TA": {
     "video_id": "XTpK91ve2TA",
@@ -24715,7 +24715,7 @@
       "model": null
     },
     "first_seen": "2026-12-14T21:52:45.229705+00:00",
-    "is_new": true
+    "is_new": false
   },
   "Tw-B8VU9f2M": {
     "video_id": "Tw-B8VU9f2M",
@@ -24735,6 +24735,66 @@
       "model": null
     },
     "first_seen": "2026-12-14T21:56:55.006130+00:00",
+    "is_new": false
+  },
+  "w8pB303n3BU": {
+    "video_id": "w8pB303n3BU",
+    "title": "Are these jobs chill, or do they give you emotional scarring?",
+    "published": "2026-12-15T15:05:51+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/w8pB303n3BU/hqdefault.jpg",
+    "description": "Are these jobs chill, or do they give you emotional scarring?",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Are these jobs chill, or do they give you emotional scarring?",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-15T15:54:28.385180+00:00",
+    "is_new": true
+  },
+  "yKn09OvDcUM": {
+    "video_id": "yKn09OvDcUM",
+    "title": "How can you tell if I'm AI?",
+    "published": "2026-12-15T01:02:32+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/yKn09OvDcUM/hqdefault.jpg",
+    "description": "Comment AI for the link to register!",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "How can you tell if I'm AI?",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-15T15:54:42.147748+00:00",
+    "is_new": true
+  },
+  "OEpXei_T2JA": {
+    "video_id": "OEpXei_T2JA",
+    "title": "KI-Filme werden langsam unheimlich",
+    "published": "2026-12-10T03:22:15+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/OEpXei_T2JA/hqdefault.jpg",
+    "description": "Happy Wan ist ein großer Sprung. Aber es ist nicht in allem besser als Seedance 2.5.\nProbiere es selbst aus: https://higgsfield.ai/ab/wezbnw\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🐦 Socials: https://go.niklassteenfatt.com/links\n\n⌚️Timestamps:\n0:00 Intro\n1:33 Black Falcon\n2:42 Preis\n3:55 Gesprächsszene\n5:41 Physik\n7:55 Animation\n9:22 Referenzen\n11:55 Kamerawinkel\n13:23 Deutsch\n14:44 Fazit\n\nJetzt deine L",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Happy Wan ist ein großer Sprung. Aber es ist nicht in allem besser als Seedance 2.5.\nProbiere es selbst aus: https://higgsfield.ai/ab/wezbnw\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kos…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-15T16:00:00.630819+00:00",
     "is_new": true
   }
 }
