@@ -24935,7 +24935,7 @@
       "model": null
     },
     "first_seen": "2026-12-17T18:44:33.899501+00:00",
-    "is_new": true
+    "is_new": false
   },
   "avTthCnRIbE": {
     "video_id": "avTthCnRIbE",
@@ -24955,6 +24955,26 @@
       "model": null
     },
     "first_seen": "2026-12-17T18:46:41.236419+00:00",
+    "is_new": false
+  },
+  "3uKyu2xw7Tk": {
+    "video_id": "3uKyu2xw7Tk",
+    "title": "The $100M AI Stack",
+    "published": "2026-12-17T21:04:22+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/3uKyu2xw7Tk/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/5z9ib",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "The $100M AI Stack",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-17T22:38:10.250756+00:00",
     "is_new": true
   }
 }
