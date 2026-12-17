@@ -24525,7 +24525,7 @@
     "description": "Register for my AI Freedom Workshop: https://vist.ly/5y7rt",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:47",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Should you trust AI to do these? (rapid fire)",
@@ -24765,7 +24765,7 @@
     "description": "Comment AI for the link to register!",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:52",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "How can you tell if I'm AI?",
@@ -24815,7 +24815,7 @@
       "model": null
     },
     "first_seen": "2026-12-17T00:29:38.573101+00:00",
-    "is_new": true
+    "is_new": false
   },
   "PeB2CwYsxBk": {
     "video_id": "PeB2CwYsxBk",
@@ -24835,7 +24835,7 @@
       "model": null
     },
     "first_seen": "2026-12-17T00:34:20.576977+00:00",
-    "is_new": true
+    "is_new": false
   },
   "nsJCrKU1THI": {
     "video_id": "nsJCrKU1THI",
@@ -24855,7 +24855,7 @@
       "model": null
     },
     "first_seen": "2026-12-17T00:34:34.346600+00:00",
-    "is_new": true
+    "is_new": false
   },
   "pkek7RCaRfE": {
     "video_id": "pkek7RCaRfE",
@@ -24875,7 +24875,7 @@
       "model": null
     },
     "first_seen": "2026-12-17T00:34:49.247994+00:00",
-    "is_new": true
+    "is_new": false
   },
   "znPE9ZZmQKg": {
     "video_id": "znPE9ZZmQKg",
@@ -24895,6 +24895,26 @@
       "model": null
     },
     "first_seen": "2026-12-17T00:34:54.861988+00:00",
+    "is_new": false
+  },
+  "sleAVHKVvmU": {
+    "video_id": "sleAVHKVvmU",
+    "title": "Wie ich realistische KI-Videos mit Happy Wan erstelle",
+    "published": "2026-12-17T01:54:31+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/sleAVHKVvmU/hqdefault.jpg",
+    "description": "Beste Plattform für KI-Videos: https://higgsfield.ai/ab/sjmdez\n\n💌 Mein Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n🐦 Socials: https://go.niklassteenfatt.com/links\n\n⌚️Timestamps:\n0:00 Intro\n1:48 Das beste Modell\n3:34 Agentic Canvas und MCP\n5:17 Modellunterschiede\n6:57 Szenen für mein Intro\n8:20 Videomodelle\n9:05 Modellvergleich\n11:51 CTLT-Technik\n13:35 Codex-Prompt-Analyse\n15:21 Fazit\n\nMein Task Manager: https:",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Beste Plattform für KI-Videos: https://higgsfield.ai/ab/sjmdez\n\n💌 Mein Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein …"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-17T13:42:29.435462+00:00",
     "is_new": true
   }
 }
