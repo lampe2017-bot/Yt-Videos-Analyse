@@ -25015,6 +25015,26 @@
       "model": null
     },
     "first_seen": "2026-12-18T19:07:19.443244+00:00",
+    "is_new": false
+  },
+  "Dj3c_7lEmJk": {
+    "video_id": "Dj3c_7lEmJk",
+    "title": "You need to STACK your AI",
+    "published": "2026-12-18T21:01:55+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/Dj3c_7lEmJk/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/5zgq8",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "You need to STACK your AI",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-18T22:57:44.078967+00:00",
     "is_new": true
   }
 }
