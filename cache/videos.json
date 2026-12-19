@@ -25005,7 +25005,7 @@
     "description": "6 Christmas gifts under $100 to make you hyper productive",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "1:03",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "6 Christmas gifts under $100 to make you hyper productive",
@@ -25055,6 +25055,26 @@
       "model": null
     },
     "first_seen": "2026-12-19T01:48:22.554959+00:00",
+    "is_new": false
+  },
+  "PqjFZtiQec0": {
+    "video_id": "PqjFZtiQec0",
+    "title": "Das ist das beste KI-Geschäftsmodell für 2027",
+    "published": "2026-12-19T09:15:16+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/PqjFZtiQec0/hqdefault.jpg",
+    "description": "Leonard Schmedding berichtet aus San Francisco: Das ist das beste Geschäftsmodell um 2027 in Deutschland mit KI Geld zu verdienen.\n\nBaue deine eigenen Apps mit Agentic Coding: https://vibecoding.de\n\nKostenfreies Erstgespräch: https://www.kiberatung.de/?utm_source=kiberatung.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=LeonardSchmedding\n\nBaue deine KI-Agentur auf: https://aiagentur.de/?utm_source=aiagentur.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=LeonardSchmedding \n\nBewirb dich bei Everlast Ventures: https://everlastventures.de\n\n--------------------------------",
+    "channel_handle": "LeonardSchmedding",
+    "channel_id": "UCiKCgeGNFCoLF086q-Bl-HA",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Leonard Schmedding berichtet aus San Francisco: Das ist das beste Geschäftsmodell um 2027 in Deutschland mit KI Geld zu verdienen.\n\nBaue deine eigenen Apps mit Agentic Coding: https://vibecoding.de\n\nKostenfreies Erstgespräch: https://www.ki…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-19T13:26:42.772993+00:00",
     "is_new": true
   }
 }
