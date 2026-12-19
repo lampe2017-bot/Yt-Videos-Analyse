@@ -25096,5 +25096,25 @@
     },
     "first_seen": "2026-12-19T17:46:15.219683+00:00",
     "is_new": false
+  },
+  "y5JZQz9SqiI": {
+    "video_id": "y5JZQz9SqiI",
+    "title": "AI will replace these 3 jobs in 2027",
+    "published": "2026-12-19T21:01:50+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/y5JZQz9SqiI/hqdefault.jpg",
+    "description": "AI will replace these 3 jobs in 2027",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "AI will replace these 3 jobs in 2027",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-19T23:39:30.887378+00:00",
+    "is_new": true
   }
 }
