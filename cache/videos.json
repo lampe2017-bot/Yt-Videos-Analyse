@@ -25040,7 +25040,7 @@
   "PrqcePz7Sxs": {
     "video_id": "PrqcePz7Sxs",
     "title": "Kings Club - Youth Program",
-    "published": "2026-12-19T00:07:46+00:00",
+    "published": "2026-12-19T14:09:04+00:00",
     "thumbnail": "https://i1.ytimg.com/vi/PrqcePz7Sxs/hqdefault.jpg",
     "description": "Kings Club - Youth Program",
     "channel_handle": "danmartell",
@@ -25075,6 +25075,26 @@
       "model": null
     },
     "first_seen": "2026-12-19T13:26:42.772993+00:00",
+    "is_new": false
+  },
+  "ksgcaknECVY": {
+    "video_id": "ksgcaknECVY",
+    "title": "ADHD + ChatGPT Skydive will make you a weapon",
+    "published": "2026-12-19T15:04:40+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/ksgcaknECVY/hqdefault.jpg",
+    "description": "Comment \"AI\" to register for my AI FREEDOM WORKSHOP on Jan 16",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "ADHD + ChatGPT Skydive will make you a weapon",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-19T17:46:15.219683+00:00",
     "is_new": true
   }
 }
