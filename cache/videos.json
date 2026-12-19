@@ -25035,6 +25035,26 @@
       "model": null
     },
     "first_seen": "2026-12-18T22:57:44.078967+00:00",
+    "is_new": false
+  },
+  "PrqcePz7Sxs": {
+    "video_id": "PrqcePz7Sxs",
+    "title": "Kings Club - Youth Program",
+    "published": "2026-12-19T00:07:46+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/PrqcePz7Sxs/hqdefault.jpg",
+    "description": "Kings Club - Youth Program",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Kings Club - Youth Program",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-19T01:48:22.554959+00:00",
     "is_new": true
   }
 }
