@@ -24965,7 +24965,7 @@
     "description": "Register for my AI Freedom Workshop: https://vist.ly/5z9ib",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:52",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "The $100M AI Stack",
@@ -25025,7 +25025,7 @@
     "description": "Register for my AI Freedom Workshop: https://vist.ly/5zgq8",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:30",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "You need to STACK your AI",
@@ -25045,7 +25045,7 @@
     "description": "Kings Club - Youth Program",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "1:06:29",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Kings Club - Youth Program",
@@ -25065,7 +25065,7 @@
     "description": "Leonard Schmedding berichtet aus San Francisco: Das ist das beste Geschäftsmodell um 2027 in Deutschland mit KI Geld zu verdienen.\n\nBaue deine eigenen Apps mit Agentic Coding: https://vibecoding.de\n\nKostenfreies Erstgespräch: https://www.kiberatung.de/?utm_source=kiberatung.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=LeonardSchmedding\n\nBaue deine KI-Agentur auf: https://aiagentur.de/?utm_source=aiagentur.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=LeonardSchmedding \n\nBewirb dich bei Everlast Ventures: https://everlastventures.de\n\n--------------------------------",
     "channel_handle": "LeonardSchmedding",
     "channel_id": "UCiKCgeGNFCoLF086q-Bl-HA",
-    "duration": "",
+    "duration": "17:16",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
@@ -25085,7 +25085,7 @@
     "description": "Comment \"AI\" to register for my AI FREEDOM WORKSHOP on Jan 16",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:41",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "ADHD + ChatGPT Skydive will make you a weapon",
@@ -25105,7 +25105,7 @@
     "description": "AI will replace these 3 jobs in 2027",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:44",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "AI will replace these 3 jobs in 2027",
@@ -25115,6 +25115,6 @@
       "model": null
     },
     "first_seen": "2026-12-19T23:39:30.887378+00:00",
-    "is_new": true
+    "is_new": false
   }
 }
