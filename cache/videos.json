@@ -25116,5 +25116,25 @@
     },
     "first_seen": "2026-12-19T23:39:30.887378+00:00",
     "is_new": false
+  },
+  "ZEMCh2h-tMw": {
+    "video_id": "ZEMCh2h-tMw",
+    "title": "ChatGPT Skydive ist der Wahnsinn! KI ist jetzt besser als jeder Mensch am Computer | KI-NEWS",
+    "published": "2026-12-20T09:15:33+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/ZEMCh2h-tMw/hqdefault.jpg",
+    "description": "KI-News: OpenAI Skydive bedient deinen Mac per Sprache, und ich zeige dir live im Praxistest, wie weit das schon trägt und wo das Wochenkontingent bremst. Dazu Claude Quick Write und Meta Muse Video 2 mit Phil, Marcels Test, ob GPT-6.3 Astra wirklich deinen PIN errät, und der KI-Durchbruch der Woche. \n\nSichere dir das kostenfreie Voice-Agent-Bundle für 2027: https://voiceagentreport.de\n\nDu hast ein Unternehmen, willst den Anschluss nicht verpassen und dir durch KI-Integration einen Wettbewerbsvorteil sichern? Wir implementieren KI-Lösungen in deinem Unternehmen, die WIRKLICH Umsatz bringen und",
+    "channel_handle": "everlastai",
+    "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "KI-News: OpenAI Skydive bedient deinen Mac per Sprache, und ich zeige dir live im Praxistest, wie weit das schon trägt und wo das Wochenkontingent bremst. Dazu Claude Quick Write und Meta Muse Video 2 mit Phil, Marcels Test, ob GPT-6.3 Astr…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-20T14:56:31.480614+00:00",
+    "is_new": true
   }
 }
