@@ -25255,7 +25255,7 @@
       "model": null
     },
     "first_seen": "2026-12-21T17:03:07.614116+00:00",
-    "is_new": true
+    "is_new": false
   },
   "H1jKIz8mXo0": {
     "video_id": "H1jKIz8mXo0",
@@ -25275,6 +25275,26 @@
       "model": null
     },
     "first_seen": "2026-12-21T17:05:13.516094+00:00",
+    "is_new": false
+  },
+  "eUrE6yH2Y0I": {
+    "video_id": "eUrE6yH2Y0I",
+    "title": "NEVER say these words",
+    "published": "2026-12-21T21:00:52+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/eUrE6yH2Y0I/hqdefault.jpg",
+    "description": "NEVER say these words",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "NEVER say these words",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-21T23:43:53.827980+00:00",
     "is_new": true
   }
 }
