@@ -25155,7 +25155,7 @@
       "model": null
     },
     "first_seen": "2026-12-20T22:07:28.597296+00:00",
-    "is_new": true
+    "is_new": false
   },
   "up_LbwvL07k": {
     "video_id": "up_LbwvL07k",
@@ -25175,7 +25175,7 @@
       "model": null
     },
     "first_seen": "2026-12-20T22:07:35.787506+00:00",
-    "is_new": true
+    "is_new": false
   },
   "achA3Woj2Vo": {
     "video_id": "achA3Woj2Vo",
@@ -25195,7 +25195,7 @@
       "model": null
     },
     "first_seen": "2026-12-20T22:08:33.838768+00:00",
-    "is_new": true
+    "is_new": false
   },
   "_vDlYqjlD8Y": {
     "video_id": "_vDlYqjlD8Y",
@@ -25215,7 +25215,7 @@
       "model": null
     },
     "first_seen": "2026-12-20T22:09:31.895882+00:00",
-    "is_new": true
+    "is_new": false
   },
   "tclFcfFjRlQ": {
     "video_id": "tclFcfFjRlQ",
@@ -25235,6 +25235,6 @@
       "model": null
     },
     "first_seen": "2026-12-20T22:09:45.918030+00:00",
-    "is_new": true
+    "is_new": false
   }
 }
