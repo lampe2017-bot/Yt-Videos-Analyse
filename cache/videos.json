@@ -25145,7 +25145,7 @@
     "description": "AI DOs vs DON'Ts",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:39",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "AI DOs vs DON'Ts",
@@ -25236,5 +25236,45 @@
     },
     "first_seen": "2026-12-20T22:09:45.918030+00:00",
     "is_new": false
+  },
+  "8nSkMnM3vv0": {
+    "video_id": "8nSkMnM3vv0",
+    "title": "AI vs Human (Is your job safe?)",
+    "published": "2026-12-21T15:04:41+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/8nSkMnM3vv0/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/5zvk7",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "AI vs Human (Is your job safe?)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-21T17:03:07.614116+00:00",
+    "is_new": true
+  },
+  "H1jKIz8mXo0": {
+    "video_id": "H1jKIz8mXo0",
+    "title": "Ich hab die Flitterwochen gevloggt",
+    "published": "2026-12-21T12:00:06+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/H1jKIz8mXo0/hqdefault.jpg",
+    "description": "Hater würden sagen, es ist KI. \nHochzeitsfilm: https://youtu.be/O0fmDvOfhfo\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🐦 Socials: https://go.niklassteenfatt.com/links\n\n⌚️Timestamps:\n00:00 Flitterwochen!\n00:46 Room Tour\n02:36 Frau Steenfatt\n03:10 Tischtennis & Padel\n04:39 Dinner am Strand\n05:10 Schach & Gym\n06:41 Riffhaie bei Nacht\n07:38 Tropenregen\n09:14 Absurder Hotelservice\n09:51 Schnorcheln\n10:29 Jetski",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Hater würden sagen, es ist KI. \nHochzeitsfilm: https://youtu.be/O0fmDvOfhfo\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-21T17:05:13.516094+00:00",
+    "is_new": true
   }
 }
