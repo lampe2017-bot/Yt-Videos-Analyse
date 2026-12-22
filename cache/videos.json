@@ -25225,7 +25225,7 @@
     "description": "",
     "channel_handle": "niklassteenfatt",
     "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
-    "duration": "",
+    "duration": "1:22",
     "transcript_lang": null,
     "summary": {
       "hook": "Kein Auto-Transkript verfügbar.",
@@ -25296,5 +25296,45 @@
     },
     "first_seen": "2026-12-21T23:43:53.827980+00:00",
     "is_new": false
+  },
+  "NQuYA7F9MMo": {
+    "video_id": "NQuYA7F9MMo",
+    "title": "Das passiert 2027: Claude Model 7, Neues ChatGPT-Gerät, 1 Million Roboter & 800.000 Jobs weg",
+    "published": "2026-12-22T16:22:48+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/NQuYA7F9MMo/hqdefault.jpg",
+    "description": "\"Model 7, OpenAIs erstes Gerät, humanoide Roboter und 800.000 Jobs: Im VORSPRUNG Podcast geben Prof. Dr. Pero Mićić, Robert Lange, Kim Isenberg und Dr. Sebastian Raschka ihre Prognosen für 2027 ab.\n\nProf. Dr. Pero Mićić, international führender Experte für Zukunftsstrategien und Managementberater\nhttps://www.linkedin.com/in/peromicic/\nRobert Lange, KI-Forscher und Gründungsmitglied bei Sakana AI\nhttps://de.linkedin.com/in/robert-tjarko-lange-19539a12a\nKim Isenberg, KI-Insider und Betreiber des größten X-Channels über KI-News\nhttps://www.linkedin.com/in/kim-isenberg-581b3520a/\nDr. Sebastian Ras",
+    "channel_handle": "everlastai",
+    "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "\"Model 7, OpenAIs erstes Gerät, humanoide Roboter und 800.000 Jobs: Im VORSPRUNG Podcast geben Prof. Dr. Pero Mićić, Robert Lange, Kim Isenberg und Dr. Sebastian Raschka ihre Prognosen für 2027 ab.\n\nProf. Dr. Pero Mićić, international führe…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-22T19:30:12.070018+00:00",
+    "is_new": true
+  },
+  "7l1eGn_nURU": {
+    "video_id": "7l1eGn_nURU",
+    "title": "Green Flag vs Red Flag (AI Edition)",
+    "published": "2026-12-22T15:05:35+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/7l1eGn_nURU/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/523wd",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Green Flag vs Red Flag (AI Edition)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-22T19:32:07.652480+00:00",
+    "is_new": true
   }
 }
