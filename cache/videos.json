@@ -25302,7 +25302,7 @@
     "title": "Das passiert 2027: Claude Model 7, Neues ChatGPT-Gerät, 1 Million Roboter & 800.000 Jobs weg",
     "published": "2026-12-22T16:22:48+00:00",
     "thumbnail": "https://i3.ytimg.com/vi/NQuYA7F9MMo/hqdefault.jpg",
-    "description": "\"Model 7, OpenAIs erstes Gerät, humanoide Roboter und 800.000 Jobs: Im VORSPRUNG Podcast geben Prof. Dr. Pero Mićić, Robert Lange, Kim Isenberg und Dr. Sebastian Raschka ihre Prognosen für 2027 ab.\n\nProf. Dr. Pero Mićić, international führender Experte für Zukunftsstrategien und Managementberater\nhttps://www.linkedin.com/in/peromicic/\nRobert Lange, KI-Forscher und Gründungsmitglied bei Sakana AI\nhttps://de.linkedin.com/in/robert-tjarko-lange-19539a12a\nKim Isenberg, KI-Insider und Betreiber des größten X-Channels über KI-News\nhttps://www.linkedin.com/in/kim-isenberg-581b3520a/\nDr. Sebastian Ras",
+    "description": "Model 7, OpenAIs erstes Gerät, humanoide Roboter und 800.000 Jobs: Im VORSPRUNG Podcast geben Leonard Schmedding, Prof. Dr. Pero Mićić, Robert Lange, Kim Isenberg und Dr. Sebastian Raschka ihre Prognosen für 2027 ab.\n\nProf. Dr. Pero Mićić, international führender Experte für Zukunftsstrategien und Managementberater\nhttps://www.linkedin.com/in/peromicic/\nRobert Lange, KI-Forscher und Gründungsmitglied bei Sakana AI\nhttps://de.linkedin.com/in/robert-tjarko-lange-19539a12a\nKim Isenberg, KI-Insider und Betreiber des größten X-Channels über KI-News\nhttps://www.linkedin.com/in/kim-isenberg-581b3520a",
     "channel_handle": "everlastai",
     "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
     "duration": "",
@@ -25310,12 +25310,12 @@
     "summary": {
       "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
       "bullets": [
-        "\"Model 7, OpenAIs erstes Gerät, humanoide Roboter und 800.000 Jobs: Im VORSPRUNG Podcast geben Prof. Dr. Pero Mićić, Robert Lange, Kim Isenberg und Dr. Sebastian Raschka ihre Prognosen für 2027 ab.\n\nProf. Dr. Pero Mićić, international führe…"
+        "Model 7, OpenAIs erstes Gerät, humanoide Roboter und 800.000 Jobs: Im VORSPRUNG Podcast geben Leonard Schmedding, Prof. Dr. Pero Mićić, Robert Lange, Kim Isenberg und Dr. Sebastian Raschka ihre Prognosen für 2027 ab.\n\nProf. Dr. Pero Mićić, …"
       ],
       "model": null
     },
     "first_seen": "2026-12-22T19:30:12.070018+00:00",
-    "is_new": true
+    "is_new": false
   },
   "7l1eGn_nURU": {
     "video_id": "7l1eGn_nURU",
@@ -25335,6 +25335,26 @@
       "model": null
     },
     "first_seen": "2026-12-22T19:32:07.652480+00:00",
+    "is_new": false
+  },
+  "30sV3V1yKIQ": {
+    "video_id": "30sV3V1yKIQ",
+    "title": "3 gifts to make more money (people always forget #3)",
+    "published": "2026-12-22T21:04:13+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/30sV3V1yKIQ/hqdefault.jpg",
+    "description": "3 gifts to make more money (people always forget #3)",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "3 gifts to make more money (people always forget #3)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-22T23:57:28.272916+00:00",
     "is_new": true
   }
 }
