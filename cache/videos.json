@@ -25325,7 +25325,7 @@
     "description": "Register for my AI Freedom Workshop: https://vist.ly/523wd",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:54",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Green Flag vs Red Flag (AI Edition)",
@@ -25375,7 +25375,7 @@
       "model": null
     },
     "first_seen": "2026-12-23T18:02:18.525334+00:00",
-    "is_new": true
+    "is_new": false
   },
   "N66luPetsOA": {
     "video_id": "N66luPetsOA",
@@ -25395,6 +25395,46 @@
       "model": null
     },
     "first_seen": "2026-12-23T18:02:32.152997+00:00",
+    "is_new": false
+  },
+  "ZWu9RV6U998": {
+    "video_id": "ZWu9RV6U998",
+    "title": "$20 or a Mystery Box? (he sent us a video later)",
+    "published": "2026-12-23T21:02:42+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/ZWu9RV6U998/hqdefault.jpg",
+    "description": "$20 or a Mystery Box? (he sent us a video later)",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "$20 or a Mystery Box? (he sent us a video later)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-23T22:41:09.460289+00:00",
+    "is_new": true
+  },
+  "0pUXTgeZ0gw": {
+    "video_id": "0pUXTgeZ0gw",
+    "title": "Ich habe mein Lieblingsspiel nachgebaut",
+    "published": "2026-12-23T21:55:35+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/0pUXTgeZ0gw/hqdefault.jpg",
+    "description": "Bester Laptop für AI + Gaming: https://msi.gm/SDF0CFC9\n\nKann ich Populous: The Beginning rechtzeitig für unsere Weihnachts-LAN mit KI nachbauen? Ich zeige euch, wie ich von den ersten Entwürfen zum spielbaren Remake gekommen bin, was mich das gekostet hat und wie sich die KI-Gegner (Reinforcement Learning!) gegen mich geschlagen haben.\n\nGithub Repo folgt!\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🐦 Social",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Bester Laptop für AI + Gaming: https://msi.gm/SDF0CFC9\n\nKann ich Populous: The Beginning rechtzeitig für unsere Weihnachts-LAN mit KI nachbauen? Ich zeige euch, wie ich von den ersten Entwürfen zum spielbaren Remake gekommen bin, was mich d…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-23T22:43:45.139652+00:00",
     "is_new": true
   }
 }
