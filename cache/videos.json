@@ -25356,5 +25356,45 @@
     },
     "first_seen": "2026-12-22T23:57:28.272916+00:00",
     "is_new": false
+  },
+  "dfxrttlPIhA": {
+    "video_id": "dfxrttlPIhA",
+    "title": "Good, Better, Best (AI EDITION)",
+    "published": "2026-12-23T15:04:13+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/dfxrttlPIhA/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/529y7",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "0:56",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Good, Better, Best (AI EDITION)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-23T18:02:18.525334+00:00",
+    "is_new": true
+  },
+  "N66luPetsOA": {
+    "video_id": "N66luPetsOA",
+    "title": "I Built a 1-Person Content Engine with AI",
+    "published": "2026-12-23T15:03:02+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/N66luPetsOA/hqdefault.jpg",
+    "description": "✅ Register for my FREE live AI Freedom Workshop on Jan 16: https://go.danmartell.com/aifw-lf-769\n\nMost business owners think posting every day means finding more time to write, script, and film.\n\nI do it differently. I record the work I already do, and that becomes my content.\n\nIn this video, I show you how to turn your calendar into a steady supply of content, so your business keeps showing up online without taking more of your time.\n\nPrompts from this video:\n\n1. Taste prompt:\nWatch these 10 videos. Tell me what the first 3 seconds have in common, why each one makes sense on its own, and why ",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "✅ Register for my FREE live AI Freedom Workshop on Jan 16: https://go.danmartell.com/aifw-lf-769\n\nMost business owners think posting every day means finding more time to write, script, and film.\n\nI do it differently. I record the work I alr…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-23T18:02:32.152997+00:00",
+    "is_new": true
   }
 }
