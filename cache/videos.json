@@ -25345,7 +25345,7 @@
     "description": "3 gifts to make more money (people always forget #3)",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:45",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "3 gifts to make more money (people always forget #3)",
@@ -25422,7 +25422,7 @@
     "title": "Ich habe mein Lieblingsspiel nachgebaut",
     "published": "2026-12-23T21:55:35+00:00",
     "thumbnail": "https://i1.ytimg.com/vi/0pUXTgeZ0gw/hqdefault.jpg",
-    "description": "Bester Laptop für AI + Gaming: https://msi.gm/SDF0CFC9\n\nKann ich Populous: The Beginning rechtzeitig für unsere Weihnachts-LAN mit KI nachbauen? Ich zeige euch, wie ich von den ersten Entwürfen zum spielbaren Remake gekommen bin, was mich das gekostet hat und wie sich die KI-Gegner (Reinforcement Learning!) gegen mich geschlagen haben.\n\nGithub Repo folgt!\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🐦 Social",
+    "description": "Bester Laptop für AI + Gaming: https://msi.gm/SDF0CFC9\n\nKann ich Populous: The Beginning rechtzeitig für unsere Weihnachts-LAN mit KI nachbauen? Ich zeige euch, wie ich von den ersten Entwürfen zum spielbaren Remake gekommen bin, was mich das gekostet hat und wie sich die KI-Gegner (Reinforcement Learning!) gegen mich geschlagen haben.\n\nGithub: https://github.com/steenfatt/populousremake\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklass",
     "channel_handle": "niklassteenfatt",
     "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
     "duration": "",
@@ -25455,7 +25455,7 @@
       "model": null
     },
     "first_seen": "2026-12-24T09:46:54.432534+00:00",
-    "is_new": true
+    "is_new": false
   },
   "YXoC0m-N05w": {
     "video_id": "YXoC0m-N05w",
@@ -25475,6 +25475,66 @@
       "model": null
     },
     "first_seen": "2026-12-24T09:49:27.922315+00:00",
+    "is_new": false
+  },
+  "eoweBWfIiv4": {
+    "video_id": "eoweBWfIiv4",
+    "title": "KI braucht keine Forscher mehr. Das wird 2027 passieren - Dr. Richard Socher",
+    "published": "2026-12-24T10:30:13+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/eoweBWfIiv4/hqdefault.jpg",
+    "description": "KI-Forscher und Recursive-Gründer Richard Socher erklärt, warum AGI schon da ist, KI ab 2027 ohne menschliche Forscher an sich selbst forschen kann und ein Verbot der Superintelligenz einen Überwachungsstaat bräuchte.\n\nWährend du dieses Video schaust, können Angreifer längst in deinen Systemen sitzen. Wo die typischen Einfallstore in deinem Unternehmen liegen und wie du sie schließt, steht im kostenfreien KI-Sicherheitsreport: https://kisicherheitsreport.de\n\nHol dir jeden Tag kostenfrei die wichtigsten Updates aus KI, Robotik und Zukunft direkt aufs Handy, im Everlast AI WhatsApp-Kanal, anonym",
+    "channel_handle": "everlastai",
+    "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "KI-Forscher und Recursive-Gründer Richard Socher erklärt, warum AGI schon da ist, KI ab 2027 ohne menschliche Forscher an sich selbst forschen kann und ein Verbot der Superintelligenz einen Überwachungsstaat bräuchte.\n\nWährend du dieses Vid…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-24T16:54:23.471074+00:00",
+    "is_new": true
+  },
+  "7eY8Myj5zQY": {
+    "video_id": "7eY8Myj5zQY",
+    "title": "AI Olympics",
+    "published": "2026-12-24T15:07:00+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/7eY8Myj5zQY/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/52fim",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "AI Olympics",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-24T16:56:29.516946+00:00",
+    "is_new": true
+  },
+  "e3EPbPiS0rY": {
+    "video_id": "e3EPbPiS0rY",
+    "title": "Opus 5.6: Kann alles, darf nichts?!",
+    "published": "2026-12-24T13:00:28+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/e3EPbPiS0rY/hqdefault.jpg",
+    "description": "Jetzt Videos erstellen mit Claude und ChatGPT: https://higgsfield.ai/ab/brffrs\n(Bis Montag außerdem 14 Tage kostenloses Anime Studio!)\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos)\n\n💠 Mein komplettes Produktivitätssystem: https://fokus.so?el=youtube\n\n💌 Newsletter: https://go.niklassteenfatt.com/newsletter\n\n🐦 Socials: https://go.niklassteenfatt.com/links\n\n💡AUS DEM VIDEO:\nUpscale Shooter: https://upscale.niklas.so/\n\n⌚️Timestamps:\n0:00 Intro\n0:54 Benchmarks\n2:42 Strengere Regeln\n3:31 Fußballanalyse\n8:10 KI-Clips erstellen\n8:42 Begehbare",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Jetzt Videos erstellen mit Claude und ChatGPT: https://higgsfield.ai/ab/brffrs\n(Bis Montag außerdem 14 Tage kostenloses Anime Studio!)\n\n🌟 Teste deine Lebensbalance: https://quiz.niklassteenfatt.com/wheeloflife?el=youtube (komplett kostenlos…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-24T16:59:13.163032+00:00",
     "is_new": true
   }
 }
