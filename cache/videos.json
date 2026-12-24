@@ -25495,7 +25495,7 @@
       "model": null
     },
     "first_seen": "2026-12-24T16:54:23.471074+00:00",
-    "is_new": true
+    "is_new": false
   },
   "7eY8Myj5zQY": {
     "video_id": "7eY8Myj5zQY",
@@ -25515,7 +25515,7 @@
       "model": null
     },
     "first_seen": "2026-12-24T16:56:29.516946+00:00",
-    "is_new": true
+    "is_new": false
   },
   "e3EPbPiS0rY": {
     "video_id": "e3EPbPiS0rY",
@@ -25535,6 +25535,26 @@
       "model": null
     },
     "first_seen": "2026-12-24T16:59:13.163032+00:00",
+    "is_new": false
+  },
+  "If9vil10SGk": {
+    "video_id": "If9vil10SGk",
+    "title": "How to improve your life (this is what I tell my kids)",
+    "published": "2026-12-24T21:01:45+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/If9vil10SGk/hqdefault.jpg",
+    "description": "How to improve your life (this is what I tell my kids)",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "How to improve your life (this is what I tell my kids)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-24T21:45:22.184309+00:00",
     "is_new": true
   }
 }
