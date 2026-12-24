@@ -25245,7 +25245,7 @@
     "description": "Register for my AI Freedom Workshop: https://vist.ly/5zvk7",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:26",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "AI vs Human (Is your job safe?)",
@@ -25415,7 +25415,7 @@
       "model": null
     },
     "first_seen": "2026-12-23T22:41:09.460289+00:00",
-    "is_new": true
+    "is_new": false
   },
   "0pUXTgeZ0gw": {
     "video_id": "0pUXTgeZ0gw",
@@ -25435,6 +25435,46 @@
       "model": null
     },
     "first_seen": "2026-12-23T22:43:45.139652+00:00",
+    "is_new": false
+  },
+  "hDirpLwyQIg": {
+    "video_id": "hDirpLwyQIg",
+    "title": "Year End King's Club  💪 (free youth event in Kelowna)",
+    "published": "2026-12-24T01:01:55+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/hDirpLwyQIg/hqdefault.jpg",
+    "description": "Year End King's Club  💪 (free youth event in Kelowna)",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Year End King's Club  💪 (free youth event in Kelowna)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-24T09:46:54.432534+00:00",
+    "is_new": true
+  },
+  "YXoC0m-N05w": {
+    "video_id": "YXoC0m-N05w",
+    "title": "Wer kennt noch Populous: The Beginning? Übrigens, Link zum MSI Laptop in meiner Bio, starkes Teil!",
+    "published": "2026-12-24T09:38:27+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/YXoC0m-N05w/hqdefault.jpg",
+    "description": "",
+    "channel_handle": "niklassteenfatt",
+    "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
+    "duration": "",
+    "transcript_lang": null,
+    "summary": {
+      "hook": "Kein Auto-Transkript verfügbar.",
+      "bullets": [
+        "—"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-24T09:49:27.922315+00:00",
     "is_new": true
   }
 }
