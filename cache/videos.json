@@ -25556,5 +25556,25 @@
     },
     "first_seen": "2026-12-24T21:45:22.184309+00:00",
     "is_new": false
+  },
+  "t2aNclK6a9Q": {
+    "video_id": "t2aNclK6a9Q",
+    "title": "I built my AI bot off 3 books (it finds what to fix)",
+    "published": "2026-12-25T15:05:27+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/t2aNclK6a9Q/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/52jfy",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "0:45",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "I built my AI bot off 3 books (it finds what to fix)",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-25T15:56:07.640899+00:00",
+    "is_new": true
   }
 }
