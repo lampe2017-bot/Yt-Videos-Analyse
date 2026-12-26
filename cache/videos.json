@@ -25505,7 +25505,7 @@
     "description": "Register for my AI Freedom Workshop: https://vist.ly/52fim",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:46",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "AI Olympics",
@@ -25545,7 +25545,7 @@
     "description": "How to improve your life (this is what I tell my kids)",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:26",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "How to improve your life (this is what I tell my kids)",
@@ -25576,5 +25576,25 @@
     },
     "first_seen": "2026-12-25T15:56:07.640899+00:00",
     "is_new": false
+  },
+  "dIQdFODxKmo": {
+    "video_id": "dIQdFODxKmo",
+    "title": "I asked ChatGPT how it would destroy young men",
+    "published": "2026-12-25T21:02:29+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/dIQdFODxKmo/hqdefault.jpg",
+    "description": "I asked ChatGPT how it would destroy young men\n\nComment \"AI\" to register for my AI FREEDOM WORKSHOP on Jan 16",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "I asked ChatGPT how it would destroy young men\n\nComment \"AI\" to register for my AI FREEDOM WORKSHOP on Jan 16"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-26T00:53:31.290940+00:00",
+    "is_new": true
   }
 }
