@@ -25595,6 +25595,26 @@
       "model": null
     },
     "first_seen": "2026-12-26T00:53:31.290940+00:00",
+    "is_new": false
+  },
+  "9IO8heUIDNo": {
+    "video_id": "9IO8heUIDNo",
+    "title": "Das ist der letzte Job, der von KI ersetzt wird (sagt OpenAI selbst)",
+    "published": "2026-12-26T09:15:03+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/9IO8heUIDNo/hqdefault.jpg",
+    "description": "In diesem Video zeige ich dir, was passiert, wenn künstliche Intelligenz nahezu kostenlos ist, und welcher Job der letzte sein wird (laut OpenAI).\n\nSichere dir kostenfrei deinen Platz im Agentic Marketing Workshop: In rund 2 Stunden besprechen wir live inklusive persönlichem Q&A, was du jetzt wissen musst, um dich und dein Unternehmen zukunftssicher aufzustellen: https://kilernen.de/agentic-marketing-workshop\n\nKostenfreies Erstgespräch: https://www.kiberatung.de/?utm_source=kiberatung.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=LeonardSchmedding\n\nBaue deine KI-Agentur auf: http",
+    "channel_handle": "LeonardSchmedding",
+    "channel_id": "UCiKCgeGNFCoLF086q-Bl-HA",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "In diesem Video zeige ich dir, was passiert, wenn künstliche Intelligenz nahezu kostenlos ist, und welcher Job der letzte sein wird (laut OpenAI).\n\nSichere dir kostenfrei deinen Platz im Agentic Marketing Workshop: In rund 2 Stunden besprec…"
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-26T13:52:55.546483+00:00",
     "is_new": true
   }
 }
