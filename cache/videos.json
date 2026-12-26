@@ -25285,7 +25285,7 @@
     "description": "NEVER say these words",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:22",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "NEVER say these words",
@@ -25615,6 +25615,26 @@
       "model": null
     },
     "first_seen": "2026-12-26T13:52:55.546483+00:00",
+    "is_new": false
+  },
+  "Ygl2h5qwrpk": {
+    "video_id": "Ygl2h5qwrpk",
+    "title": "Build an AI Agent in 60 seconds",
+    "published": "2026-12-26T15:01:35+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/Ygl2h5qwrpk/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/52nmx",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Build an AI Agent in 60 seconds",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-26T18:32:48.740462+00:00",
     "is_new": true
   }
 }
