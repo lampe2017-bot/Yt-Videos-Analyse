@@ -25445,7 +25445,7 @@
     "description": "Year End King's Club  💪 (free youth event in Kelowna)",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:10",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Year End King's Club  💪 (free youth event in Kelowna)",
@@ -25465,7 +25465,7 @@
     "description": "",
     "channel_handle": "niklassteenfatt",
     "channel_id": "UCzsfkUFa1_4F4cZeSLv5dFQ",
-    "duration": "",
+    "duration": "2:53",
     "transcript_lang": null,
     "summary": {
       "hook": "Kein Auto-Transkript verfügbar.",
@@ -25635,6 +25635,46 @@
       "model": null
     },
     "first_seen": "2026-12-26T18:32:48.740462+00:00",
+    "is_new": false
+  },
+  "n6Oqqfl7wTI": {
+    "video_id": "n6Oqqfl7wTI",
+    "title": "My kids' school grades",
+    "published": "2026-12-26T21:00:39+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/n6Oqqfl7wTI/hqdefault.jpg",
+    "description": "My kids' school grades",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "My kids' school grades",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-26T22:33:34.342256+00:00",
+    "is_new": true
+  },
+  "1MfhjxokY1o": {
+    "video_id": "1MfhjxokY1o",
+    "title": "I was not expecting this at all 🥹",
+    "published": "2026-12-26T19:02:34+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/1MfhjxokY1o/hqdefault.jpg",
+    "description": "I was not expecting this at all 🥹",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "I was not expecting this at all 🥹",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-26T22:33:47.314414+00:00",
     "is_new": true
   }
 }
