@@ -25695,7 +25695,7 @@
       "model": null
     },
     "first_seen": "2026-12-27T16:24:32.696289+00:00",
-    "is_new": true
+    "is_new": false
   },
   "nYRbaSw_Vyg": {
     "video_id": "nYRbaSw_Vyg",
@@ -25715,7 +25715,7 @@
       "model": null
     },
     "first_seen": "2026-12-27T16:26:53.371863+00:00",
-    "is_new": true
+    "is_new": false
   },
   "O04K5ymGrFg": {
     "video_id": "O04K5ymGrFg",
@@ -25735,6 +25735,6 @@
       "model": null
     },
     "first_seen": "2026-12-27T16:28:25.553679+00:00",
-    "is_new": true
+    "is_new": false
   }
 }
