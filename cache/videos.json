@@ -25736,5 +25736,25 @@
     },
     "first_seen": "2026-12-27T16:28:25.553679+00:00",
     "is_new": false
+  },
+  "RiAmd7suF3Y": {
+    "video_id": "RiAmd7suF3Y",
+    "title": "The one kind of person almost guaranteed to be a millionaire",
+    "published": "2026-12-27T21:01:02+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/RiAmd7suF3Y/hqdefault.jpg",
+    "description": "The one kind of person almost guaranteed to be a millionaire",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "The one kind of person almost guaranteed to be a millionaire",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-28T00:25:12.189379+00:00",
+    "is_new": true
   }
 }
