@@ -25755,6 +25755,26 @@
       "model": null
     },
     "first_seen": "2026-12-28T00:25:12.189379+00:00",
+    "is_new": false
+  },
+  "U1iAZEw0QFE": {
+    "video_id": "U1iAZEw0QFE",
+    "title": "$100M AI CEO answers common AI questions",
+    "published": "2026-12-28T15:03:35+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/U1iAZEw0QFE/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/52w7a",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "$100M AI CEO answers common AI questions",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-28T18:01:10.871990+00:00",
     "is_new": true
   }
 }
