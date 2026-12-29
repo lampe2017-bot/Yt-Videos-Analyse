@@ -25815,7 +25815,7 @@
       "model": null
     },
     "first_seen": "2026-12-29T16:51:19.419033+00:00",
-    "is_new": true
+    "is_new": false
   },
   "_i6I5BBEb9Y": {
     "video_id": "_i6I5BBEb9Y",
@@ -25835,6 +25835,26 @@
       "model": null
     },
     "first_seen": "2026-12-29T16:53:52.955168+00:00",
+    "is_new": false
+  },
+  "WsDE8tL9a0c": {
+    "video_id": "WsDE8tL9a0c",
+    "title": "You don't need to be anything for me to love you",
+    "published": "2026-12-29T21:00:37+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/WsDE8tL9a0c/hqdefault.jpg",
+    "description": "You don't need to be anything for me to love you",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "You don't need to be anything for me to love you",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-29T22:33:03.988993+00:00",
     "is_new": true
   }
 }
