@@ -25875,6 +25875,26 @@
       "model": null
     },
     "first_seen": "2026-12-30T18:19:21.633369+00:00",
+    "is_new": false
+  },
+  "T3moqmeJOm8": {
+    "video_id": "T3moqmeJOm8",
+    "title": "Meetings are the biggest time waster in any company",
+    "published": "2026-12-30T21:00:48+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/T3moqmeJOm8/hqdefault.jpg",
+    "description": "Meetings are the biggest time waster in any company",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Meetings are the biggest time waster in any company",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-30T23:53:21.369974+00:00",
     "is_new": true
   }
 }
