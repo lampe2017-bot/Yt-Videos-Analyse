@@ -25855,6 +25855,26 @@
       "model": null
     },
     "first_seen": "2026-12-29T22:33:03.988993+00:00",
+    "is_new": false
+  },
+  "A6evJqlaUR0": {
+    "video_id": "A6evJqlaUR0",
+    "title": "The number AI habit",
+    "published": "2026-12-30T15:03:44+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/A6evJqlaUR0/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/638nv",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "The number AI habit",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2026-12-30T18:19:21.633369+00:00",
     "is_new": true
   }
 }
