@@ -25845,7 +25845,7 @@
     "description": "You don't need to be anything for me to love you",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:24",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "You don't need to be anything for me to love you",
@@ -25885,7 +25885,7 @@
     "description": "Meetings are the biggest time waster in any company",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "0:28",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "Meetings are the biggest time waster in any company",
@@ -25975,6 +25975,26 @@
       "model": null
     },
     "first_seen": "2027-01-01T17:01:11.338247+00:00",
+    "is_new": false
+  },
+  "Wqok9n-lfMU": {
+    "video_id": "Wqok9n-lfMU",
+    "title": "What fatherhood has taught me",
+    "published": "2027-01-01T21:01:33+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/Wqok9n-lfMU/hqdefault.jpg",
+    "description": "What fatherhood has taught me",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "What fatherhood has taught me",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2027-01-01T22:33:56.101124+00:00",
     "is_new": true
   }
 }
