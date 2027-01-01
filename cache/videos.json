@@ -25665,7 +25665,7 @@
     "description": "I was not expecting this at all 🥹",
     "channel_handle": "danmartell",
     "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-    "duration": "",
+    "duration": "1:28",
     "transcript_lang": "rss-desc",
     "summary": {
       "hook": "I was not expecting this at all 🥹",
@@ -25935,6 +25935,26 @@
       "model": null
     },
     "first_seen": "2026-12-31T20:20:10.241707+00:00",
+    "is_new": false
+  },
+  "g-bD2gppfHY": {
+    "video_id": "g-bD2gppfHY",
+    "title": "My kids don't get an allowance",
+    "published": "2026-12-31T21:00:40+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/g-bD2gppfHY/hqdefault.jpg",
+    "description": "My kids don't get an allowance",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "My kids don't get an allowance",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2027-01-01T01:31:28.371945+00:00",
     "is_new": true
   }
 }
