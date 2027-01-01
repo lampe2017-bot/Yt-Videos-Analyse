@@ -25956,5 +25956,25 @@
     },
     "first_seen": "2027-01-01T01:31:28.371945+00:00",
     "is_new": false
+  },
+  "sAKAdxyLWFs": {
+    "video_id": "sAKAdxyLWFs",
+    "title": "2027 AI Predictions from a $100M CEO",
+    "published": "2027-01-01T15:04:37+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/sAKAdxyLWFs/hqdefault.jpg",
+    "description": "Register for my AI Freedom Workshop: https://vist.ly/63i9c",
+    "channel_handle": "danmartell",
+    "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "2027 AI Predictions from a $100M CEO",
+      "bullets": [
+        "Auto-Transkript noch nicht verfügbar — wird beim nächsten Lauf erneut versucht."
+      ],
+      "model": null
+    },
+    "first_seen": "2027-01-01T17:01:11.338247+00:00",
+    "is_new": true
   }
 }
