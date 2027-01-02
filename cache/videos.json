@@ -25996,5 +25996,25 @@
     },
     "first_seen": "2027-01-01T22:33:56.101124+00:00",
     "is_new": false
+  },
+  "GJie-pkxAzc": {
+    "video_id": "GJie-pkxAzc",
+    "title": "Bitte stell dich auf harte Zeiten ein: 10 KI-Prognosen für Deutschland",
+    "published": "2027-01-02T09:15:16+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/GJie-pkxAzc/hqdefault.jpg",
+    "description": "Ich war in China unterwegs, habe mir in Shenzhen das Robot Valley angeschaut und mich immer wieder gefragt: Was bedeutet das alles für uns in Deutschland? Daraus sind zehn Prognosen über China und künstliche Intelligenz entstanden, über die im Westen kaum jemand spricht. Einige davon machen mir wirklich Sorgen. Und bei der letzten läuft die Zeit schon.\n\nKostenfreies Erstgespräch: https://www.kiberatung.de/?utm_source=kiberatung.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=LeonardSchmedding\n\nBaue deine KI-Agentur auf: https://aiagentur.de/?utm_source=aiagentur.de&utm_medium=YouTu",
+    "channel_handle": "LeonardSchmedding",
+    "channel_id": "UCiKCgeGNFCoLF086q-Bl-HA",
+    "duration": "",
+    "transcript_lang": "rss-desc",
+    "summary": {
+      "hook": "Zusammenfassung folgt — LLM-Backend nicht erreichbar.",
+      "bullets": [
+        "Ich war in China unterwegs, habe mir in Shenzhen das Robot Valley angeschaut und mich immer wieder gefragt: Was bedeutet das alles für uns in Deutschland? Daraus sind zehn Prognosen über China und künstliche Intelligenz entstanden, über die…"
+      ],
+      "model": null
+    },
+    "first_seen": "2027-01-02T09:53:55.608795+00:00",
+    "is_new": true
   }
 }
